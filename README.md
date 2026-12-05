@@ -143,4 +143,4 @@ I am currently open to:
 
 **LinkedIn:** [linkedin.com/in/collins-chukwumalume-6815662b](https://linkedin.com/in/collins-chukwumalume-6815662b)
 
-**Portfolio:** [3triple-c.github.io/APORTFOLIO](https://3triple-c.github.io/APORTFOLIO)
+**Portfolio:** [3triple-c.github.io/APORTFOLIO](https://3triple-c.github.io/collins/)
